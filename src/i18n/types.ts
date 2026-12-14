@@ -4,16 +4,7 @@ import type { Schema } from "../schema/definitions";
  * Supported locale codes
  */
 export type SupportedLocale =
-  | "en"
-  | "id"
-  | "ja"
-  | "zh"
-  | "zh-TW"
-  | "ko"
-  | "es"
-  | "fr"
-  | "de"
-  | "pt-BR";
+  "en" | "id" | "ja" | "zh" | "zh-TW" | "ko" | "es" | "fr" | "de" | "pt-BR";
 
 /**
  * Locale configuration

@@ -1,11 +1,5 @@
 export type FieldType =
-  | "TEXT"
-  | "TEXT_AREA"
-  | "NUMBER"
-  | "TOGGLE"
-  | "SELECT"
-  | "MULTI_SELECT"
-  | "DATE";
+  "TEXT" | "TEXT_AREA" | "NUMBER" | "TOGGLE" | "SELECT" | "MULTI_SELECT" | "DATE";
 
 export type FieldTypeMap = {
   TEXT: string;
